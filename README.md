@@ -45,3 +45,9 @@ If the microphone is blocked, touch your thumb to your middle finger and flick a
 - `src/main.js`: app state and frame loop
 
 `npm test` runs the catalog, gesture and snap tests.
+
+Copyright & Legal
+Copyright © 2026 kanoj143 (Kanoj Kumar). All Rights Reserved.
+
+Copyright Notice
+All source code, 3D procedural geometry definitions (src/catalog/), custom particle shaders (src/particles.js), gesture/snap detection algorithms, documentation, and visual assets in this repository are protected under applicable copyright laws (including the Indian Copyright Act, 1957 and international copyright treaties).
